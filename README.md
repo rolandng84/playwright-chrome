@@ -2,6 +2,15 @@
 
 Reusable Docker image with Playwright + Google Chrome for remote browser testing.
 
+**Status:** Maintenance — deployed at https://playwright.rolandng.io
+**Stack:** Docker (Microsoft Playwright base image + Google Chrome)
+**Ports:** none allocated; exposes the Playwright server WebSocket endpoint
+**Deploy:** Coolify, pinned to the Playwright release tag (currently v1.58.2)
+**Remote:** rolandng84/playwright-chrome (main)
+
+> Note: this is a browser-server sidecar, not a website. `https://playwright.rolandng.io/`
+> returns 404 by design — connect test runners to the `ws://` endpoint instead.
+
 ## What This Is
 
 A pre-built Docker image based on Microsoft's official Playwright image with Google Chrome added. Runs `npx playwright run-server` to provide a WebSocket endpoint that test runners can connect to.
