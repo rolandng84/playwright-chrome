@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright:v1.58.2-noble
+FROM mcr.microsoft.com/playwright:v1.62.1-noble
 
 # Install Google Chrome (Playwright base only includes Chromium)
 RUN npx playwright install --with-deps chrome
